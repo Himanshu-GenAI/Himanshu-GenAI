@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:30:03+00:00",
+ "generated_at": "2026-12-23T21:26:59+00:00",
  "profile": {
   "login": "Himanshu-GenAI",
   "name": "Himanshu Rautela",
@@ -1490,6 +1490,21 @@
  ],
  "repos": [
   {
+   "name": "Himanshu-GenAI",
+   "description": "Animated SVG profile cards, rendered daily by GitHub Actions",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "license": null,
+   "url": "https://github.com/Himanshu-GenAI/Himanshu-GenAI",
+   "homepage": null,
+   "fork": false,
+   "private": false,
+   "created_at": "2026-11-10T11:26:50Z",
+   "pushed_at": "2026-12-23T16:30:35Z"
+  },
+  {
    "name": "PatchProof",
    "description": "Autonomous overnight AI code maintenance powered by Sonar Tirion and Future AGI Omega. Detects code quality issues, proposes fixes, verifies behaviour and delivers evidence-based morning reports.",
    "language": "TypeScript",
@@ -1503,21 +1518,6 @@
    "private": false,
    "created_at": "2026-12-21T18:33:30Z",
    "pushed_at": "2026-12-23T12:46:32Z"
-  },
-  {
-   "name": "Himanshu-GenAI",
-   "description": "Animated SVG profile cards, rendered daily by GitHub Actions",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "license": null,
-   "url": "https://github.com/Himanshu-GenAI/Himanshu-GenAI",
-   "homepage": null,
-   "fork": false,
-   "private": false,
-   "created_at": "2026-11-10T11:26:50Z",
-   "pushed_at": "2026-12-23T09:07:05Z"
   },
   {
    "name": "Ember",
